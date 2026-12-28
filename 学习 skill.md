@@ -1,4 +1,4 @@
-# Muse 主动学习升级（Muse Proactive Learning Upgrade）
+muse-learn-skill
 
 ZHU 于 2026-12-26 按 @tai_nesoberi 的 Muse Upgrade 方案设立，2026-12-28 定版为 skill。来源解説：Fujikawa Tadahiko《Museを「勝手に進化」させる方法 — Muse Upgrade》（fujikawa.com/muse-upgrade）。
 
